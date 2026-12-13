@@ -125,6 +125,3 @@ For a public deployment, review the model license, hosting costs, privacy implic
 - Gradio documentation: https://www.gradio.app/docs
 - Hugging Face Spaces: https://huggingface.co/docs/hub/spaces
 
-## License
-
-This project code is provided for educational use. The BlenderBot model and its weights are subject to the model's own license and terms; see the model page.
